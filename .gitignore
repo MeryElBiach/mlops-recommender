@@ -1,0 +1,30 @@
+# Données
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/features/*
+!data/features/.gitkeep
+
+# Métadonnées DVC
+!*.dvc
+!data/**/.gitignore
+.dvc/tmp/
+
+# Modèles entraînés
+models/*.pkl
+models/*.onnx
+
+# Stockage local MLflow
+mlruns/
+mlartifacts/
+mlflow.db*
+
+# Environnement et fichiers temporaires
+venv/
+.venv/
+.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
